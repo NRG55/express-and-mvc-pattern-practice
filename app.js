@@ -22,6 +22,10 @@ app.get("/", (req, res) => {
     res.render("index", { links: links, users: users });
 });
 
+app.get("/about", (req, res) => {
+    res.render("about", { links: links });
+});
+
 // app.use("/author", authorRouter);
 // app.use("/books", bookRouter);
 // app.use("/", indexRouter);
